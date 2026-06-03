@@ -11,7 +11,7 @@ function Registro() {
     e.preventDefault();
 
     try {
-      const res = await fetch("http://localhost:4000/api/usuario/register", {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}usuario/register`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
